@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /
+
+# Ich lasse Fehler bewusst nicht im Browser ausgeben (Debug dann über docker logs).
+php_flag display_errors off
+php_value error_reporting 0

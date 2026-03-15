@@ -1,0 +1,213 @@
+/* Forms - Luxury Style */
+
+.auth-form,
+.reservation-form {
+  max-width: 550px;
+  margin: 6rem auto;
+  background: var(--white);
+  padding: 3.5rem;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(10, 37, 64, 0.15);
+  border-top: 4px solid var(--gold);
+  animation: fadeIn 0.6s ease-out;
+}
+
+.auth-form h2,
+.reservation-form h2 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--primary-navy);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* Gold Divider under Title */
+.auth-form h2::after,
+.reservation-form h2::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: var(--gold);
+  margin: 1rem auto 0;
+}
+
+.form-group {
+  margin-bottom: 1.75rem;
+}
+
+.form-group label {
+  font-family: 'Montserrat', sans-serif;
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--primary-navy);
+  font-size: 0.9rem;
+  letter-spacing: 0.025em;
+}
+
+.form-group input,
+.form-group select {
+  font-family: 'Montserrat', sans-serif;
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--medium-gray);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: var(--white);
+  color: var(--text-dark);
+}
+
+/* Input with action (e.g. show password) */
+.input-with-action {
+  position: relative;
+}
+
+.input-with-action input {
+  padding-right: 7.5rem;
+}
+
+.input-action {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--light-gray);
+  color: var(--primary-navy);
+  border-radius: 8px;
+  padding: 0.4rem 0.7rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.input-action:hover {
+  background: var(--medium-gray);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--gold);
+  border-width: 1px;
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15), 0 4px 12px rgba(212, 175, 55, 0.1);
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.checkbox-group label {
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.625rem 1rem;
+  background: var(--light-gray);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+.checkbox-group label:hover {
+  background: var(--medium-gray);
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--gold);
+}
+
+.error-message {
+  background: #fee;
+  border: 2px solid #fcc;
+  color: #c33;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-sm);
+  font-size: 0.9rem;
+}
+
+/* Reservation UX */
+.reservation-layout {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+.reservation-form-compact {
+  margin: 2rem 0 0;
+}
+
+.field-hint {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.field-note {
+  margin-top: 0.75rem;
+  color: var(--text-gray);
+  font-size: 0.9rem;
+}
+
+.reservation-summary {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(10, 37, 64, 0.12);
+  padding: 2rem;
+  border-top: 4px solid var(--gold);
+  position: sticky;
+  top: 6.5rem;
+}
+
+.reservation-summary h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  color: var(--text-gray);
+}
+
+.summary-row strong {
+  color: var(--primary-navy);
+  font-weight: 600;
+  text-align: right;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--medium-gray);
+}
+
+.summary-total strong {
+  color: var(--primary-navy);
+  font-size: 1.25rem;
+}

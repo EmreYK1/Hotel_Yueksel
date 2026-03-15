@@ -1,0 +1,173 @@
+/* Responsive Design - Mobile First */
+
+/* Tablet & Below */
+@media (max-width: 768px) {
+  /* Container */
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  /* Navbar */
+  .navbar .container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-brand a {
+    font-size: 1.5rem;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  .nav-menu a,
+  .btn-link {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 80px 20px 60px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.05rem;
+  }
+
+  /* Grids */
+  .news-grid,
+  .reservations-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* Forms */
+  .auth-form,
+  .reservation-form {
+    padding: 2rem 1.5rem;
+    margin: 2rem auto;
+  }
+
+  /* Reservation layout */
+  .reservation-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .reservation-summary {
+    position: static;
+    top: auto;
+  }
+
+  /* Buttons */
+  .btn {
+    padding: 0.875rem 2rem;
+    font-size: 0.9rem;
+  }
+
+  /* Tables */
+  table {
+    font-size: 0.85rem;
+  }
+
+  table th,
+  table td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  /* Admin */
+  .admin-section {
+    padding: 1.5rem;
+  }
+
+  /* Profile */
+  .profile-card {
+    padding: 2rem 1.5rem;
+    margin: 2rem auto;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 2rem 0;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  /* Typography */
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  /* Buttons */
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.85rem;
+  }
+
+  /* Forms */
+  .checkbox-group {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  /* Cards */
+  .news-item-content,
+  .reservation-card {
+    padding: 1.5rem;
+  }
+
+  /* Profile */
+  .profile-card p {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* Large Screens */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1400px;
+  }
+
+  .hero h1 {
+    font-size: 4.5rem;
+  }
+
+  .hero p {
+    font-size: 1.375rem;
+  }
+}

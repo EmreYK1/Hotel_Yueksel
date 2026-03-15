@@ -1,0 +1,151 @@
+/* Navbar - Luxury Sticky Header */
+
+.navbar {
+  background: rgba(10, 37, 64, 0.98);
+  backdrop-filter: blur(10px);
+  color: var(--white);
+  padding: 1.25rem 0;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand a {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+  letter-spacing: 0.05em;
+}
+
+.nav-brand a:hover {
+  color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.nav-brand a::before {
+  content: '✦';
+  font-size: 1.5rem;
+  color: var(--gold);
+}
+
+.nav-menu {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-menu a,
+.btn-link {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.625rem 1.25rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+/* Subtile Login/Register Buttons */
+.nav-menu a:not(.nav-cta),
+.btn-link {
+  opacity: 0.9;
+}
+
+.nav-menu a:not(.nav-cta):hover,
+.btn-link:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* CTA Button - "Jetzt reservieren" */
+.nav-cta {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%) !important;
+  color: var(--primary-navy) !important;
+  font-weight: 600;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(212, 175, 55, 0.4);
+}
+
+/* User dropdown */
+.nav-user {
+  position: relative;
+}
+
+.nav-user-trigger {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.625rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.nav-user-trigger:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-caret {
+  margin-left: 0.35rem;
+  opacity: 0.9;
+}
+
+.nav-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.5rem);
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow-xl);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  min-width: 220px;
+  overflow: hidden;
+  z-index: 1100;
+}
+
+.nav-dropdown a,
+.nav-dropdown-button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  color: var(--primary-navy);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-dropdown a:hover,
+.nav-dropdown-button:hover {
+  background: var(--light-gray);
+}

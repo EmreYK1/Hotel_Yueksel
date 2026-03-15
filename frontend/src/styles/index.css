@@ -1,0 +1,29 @@
+/* Main CSS Entry Point - Hotel Yüksel */
+
+/* Import all style modules */
+@import './base.css';
+@import './animations.css';
+@import './navbar.css';
+@import './hero.css';
+@import './buttons.css';
+@import './forms.css';
+@import './cards.css';
+@import './tables.css';
+@import './footer.css';
+@import './toasts.css';
+@import './responsive.css';
+
+/* 
+  Stylesheet Organization:
+  
+  - base.css       → Reset, Variables, Typography, Layout
+  - animations.css → All animations and keyframes
+  - navbar.css     → Navigation bar styles
+  - hero.css       → Hero section (Homepage)
+  - buttons.css    → Button styles
+  - forms.css      → Form elements and validation
+  - cards.css      → News, Reservations, Profile cards
+  - tables.css     → Admin dashboard tables
+  - footer.css     → Footer styles
+  - responsive.css → Mobile responsiveness
+*/

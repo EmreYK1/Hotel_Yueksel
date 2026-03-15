@@ -1,0 +1,70 @@
+# Hotel Yüksel - Git Ignore
+# Eine zentrale Datei für das gesamte Projekt
+
+# ==============================================
+# Environment Variables (WICHTIG!)
+# ==============================================
+.env
+.env.local
+.env.*.local
+
+# ==============================================
+# Frontend (React/Vite)
+# ==============================================
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/.vite
+frontend/coverage
+
+# ==============================================
+# Backend (PHP)
+# ==============================================
+backend/*.log
+backend/*.tmp
+backend/*.cache
+
+# ==============================================
+# Docker
+# ==============================================
+docker-compose.override.yml
+
+# ==============================================
+# Backups
+# ==============================================
+backups/
+*.sql
+
+# ==============================================
+# Logs
+# ==============================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================================
+# OS Files
+# ==============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ==============================================
+# IDE / Editor
+# ==============================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==============================================
+# Temporary Files
+# ==============================================
+*.tmp
+*.temp
+.cache
